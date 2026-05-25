@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Rocket Elite"
+script="invasion_npc.lua"
+walkinterval="2000"
+floorchange="0">
+
+    <health now="250" max="250"/>
+
+  <look type="605" head="114" body="119" legs="114" feet="114" corpse="12585"/>
+</npc>
